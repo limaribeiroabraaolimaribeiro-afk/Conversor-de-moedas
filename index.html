@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Convert Money</title>
+</head>
+
+<body>
+
+    <img class="logo-socic" src="https://images.squarespace-cdn.com/content/v1/5e94a4f9b66ace504e91e15f/1587080420341-VOGTAS4C9LUA1TKE1ZMQ/sticker-7.gif" alt="logo-socic">
+
+    <main>
+        <label>
+            <p>Converter <b>de</b></p>
+            <select>
+                <option>R$ <b>RealBrasileiro</b></option>
+            </select>
+        </label>
+
+        <label>
+            <p>Converter <b>para</b></p>
+            <select class="currency-select">
+                <option value="dolar">$ Dólar Americano</option>
+                <option value="euro">€ Euro</option>
+            </select>
+        </label>
+
+        <label>
+            <p>Valor</p>
+            <input class="input" placeholder="10.000,00">
+        </label>
+
+        <button class="converte-button">Converter</button>
+
+        <section>
+            <div class="caixa1">
+                <img src="./assets/brasil 2.png" alt="logo-moeda-brasileira">
+                <p>Real</p>
+                <p class="currency-value">R$ 0,00</p>
+            </div>
+
+            <div>
+                <img class="img" src="./assets/Vector.png" alt="seta">
+            </div>
+
+            <div class="caixa1">
+                <img id="currency-img" src="./assets/estados-unidos (1) 1.png" alt="logo-moeda-convertida">
+                <p class="currency" id="currency-name">Dólar Americano</p>
+                <p class="currency-value-dc">US$ 0,00</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts.js"></script>
+
+</body>
+
+</html>
