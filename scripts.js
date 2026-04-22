@@ -50,6 +50,16 @@ function changeCurrency() {
         currencyImg.src = "./assets/Design sem nome 3.png"
     }
 
+    if (currencySelect.value === "bitcoin") {
+    currencyName.innerHTML = "Bitcoin"
+    currencyImg.src = "./assets/bitcoin 1.png"
+}
+
+if (currencySelect.value === "libra") {
+    currencyName.innerHTML = "Libra Esterlina"
+    currencyImg.src = "./assets/libra 1.png"
+}
+
     convertValues()
 }
 
